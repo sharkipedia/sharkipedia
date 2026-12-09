@@ -6,7 +6,7 @@ ruby File.read(".ruby-version").strip
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem "rails", "~> 8.1"
 # Use postgres as the database for Active Record
-gem "pg", "~> 1.6"
+gem "pg", "~> 1.7"
 # Use Puma as the app server
 gem "puma", "~> 8.1"
 # Use SCSS for stylesheets
@@ -35,7 +35,7 @@ gem "pundit", "~> 2.5"
 
 gem "roo", "~> 4.0"
 gem "rubyXL"
-gem "aws-sdk-s3", "~> 1.242", require: false
+gem "aws-sdk-s3", "~> 1.247", require: false
 
 gem "filterrific", "~> 5.2"
 # Use ActiveStorage variant
@@ -79,7 +79,7 @@ end
 group :test do
   gem "capybara", "~> 3.40"
   gem "cuprite", "~> 0.20"
-  gem "selenium-webdriver", "~> 4.27"
+  gem "selenium-webdriver", "~> 4.54"
 
   gem "capybara-select-2", "~> 0.5"
 
